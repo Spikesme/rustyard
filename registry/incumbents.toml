@@ -1182,6 +1182,22 @@ apps = ["Rhythmbox"]
 os = ["linux"]
 
 [[incumbent]]
+id = "mediamonkey"
+name = "MediaMonkey"
+maker = "Ventis Media"
+aliases = ["Media Monkey"]
+apps = ["MediaMonkey"]
+os = ["windows"]
+
+[[incumbent]]
+id = "windows-media-player"
+name = "Windows Media Player"
+maker = "Microsoft"
+aliases = ["WMP", "Windows Media Player Legacy"]
+apps = ["Windows Media Player", "Windows Media Player Legacy"]
+os = ["windows"]
+
+[[incumbent]]
 id = "mcp-server-memory"
 name = "MCP Memory Server"
 aliases = ["@modelcontextprotocol/server-memory", "Knowledge Graph Memory Server"]
